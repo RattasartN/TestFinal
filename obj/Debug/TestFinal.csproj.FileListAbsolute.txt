@@ -1,0 +1,7 @@
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\bin\Debug\TestFinal.exe.config
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\bin\Debug\TestFinal.exe
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\bin\Debug\TestFinal.pdb
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\obj\Debug\TestFinal.csproj.AssemblyReference.cache
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\obj\Debug\TestFinal.csproj.CoreCompileInputs.cache
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\obj\Debug\TestFinal.exe
+C:\Users\NK 2316\Desktop\TestFinal\TestFinal\obj\Debug\TestFinal.pdb
